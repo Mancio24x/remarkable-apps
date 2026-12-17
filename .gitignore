@@ -1,0 +1,17 @@
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Build
+build/
+dist/
+*.o
+
+# Segreti e backup del tablet (non pubblicare)
+.env
+*.pem
+id_*
+backup*/
